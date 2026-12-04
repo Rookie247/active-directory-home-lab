@@ -8,6 +8,46 @@ Domain-Joined Client
 Network Share Access
 DNS Validation
 
+## Network Diagram
+
+
+                    Host Computer
+                          │
+                          ▼
+                   Oracle VirtualBox
+                          │
+                     LabNet Network
+                    (192.168.10.0/24)
+                          │
+            ┌─────────────┴─────────────┐
+            │                           │
+            ▼                           ▼
+
++----------------------+    +----------------------+
+| Domain Controller    |    | Windows 11 Client    |
+| Windows Server 2022  |    | Client02             |
+|                      |    |                      |
+| IP: 192.168.10.20    |    | Domain Joined        |
+| Active Directory     |    | LAB.local            |
+| DNS Server           |    |                      |
+| SMB File Shares      |    | Tests Authentication |
+|                      |    | and Share Access     |
++----------------------+    +----------------------+
+
+Domain: LAB.local
+
+Technologies Used:
+
+- Windows Server 2022
+- Windows 11 Enterprise
+- Active Directory Domain Services (AD DS)
+- DNS
+- SMB File Sharing
+- Oracle VirtualBox
+- Windows Administrative Tools
+ 
+
+Project Descriptiion:
 This project is a Windows Active Directory home lab built in Oracle VirtualBox to develop practical system administration, networking, and identity management skills. The lab simulates a small business environment with centralized authentication, DNS services, organizational units, security groups, shared departmental resources, and domain-joined client systems.
 Lab Objectives
 
@@ -76,8 +116,18 @@ Skills Demonstrated
 - Domain Join Operations
 - Network Troubleshooting
 - Virtualization with Oracle VirtualBox
-Lessons Learned
-This project provided hands-on experience configuring and troubleshooting Active Directory services, DNS resolution, client connectivity, authentication issues, SMB file sharing, and virtual machine networking within a Windows enterprise environment.
+Lessons Learned:
+This project provided hands-on experience configuring and troubleshooting Active Directory services, DNS resolution, client connectivity, authentication issues, SMB file sharing, and virtual machine networking within a Windows enterprise environment.  
+Throughout this project, I also gained hands-on experience troubleshooting common Active Directory and Windows networking issues. Challenges included domain authentication failures, DNS configuration issues, SMB file sharing connectivity, user account management, and VirtualBox networking configuration.
+Resolving these issues strengthened my understanding of how Active Directory, DNS, file sharing, and client-server communication work together in a Windows enterprise environment.
+
+Troubleshooting Highlights:
+
+- Resolved domain logon failures by verifying account credentials and domain authentication.
+- Diagnosed DNS resolution issues between the client workstation and domain controller.
+- Verified connectivity using ping, nslookup, and SMB share enumeration.
+- Troubleshot Windows file sharing access using net view and network share validation.
+- Configured VirtualBox networking to allow communication between virtual machines on an isolated lab network.
 
 
  
