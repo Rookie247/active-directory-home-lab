@@ -1,4 +1,3 @@
 # active-directory-home-lab
  
-Project Overview
-Skills Demonstrated: Built Windows Server & Client machines in VirtualBox. Configured each machine to reside on the same network, allowing communication between the two. It took some time but after a while, I successfully made the server the domain controller, then added the client to the domain. So far, I've learned about setting static IP addresses, creating the domain and adding a single client, as well as resetting the client password a few times. The next step will be to add RDP and allowing RDP on the server client. I'm sure there's a lot more to learn and a lot of really cool stuff to do in VirtualBox, and I look forward to learning and doing more. The main purpose is to display to potential employers the recent hands-on experience learned though this virtual network. 
+ 
